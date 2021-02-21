@@ -5,3 +5,5 @@
 
 ![](https://raw.githubusercontent.com/vandeverj/grocery/main/pics/use-case-1.png)
 
+[Improved Use-Case diagram](https://github.com/vandeverj/grocery/wiki/Improved-Use-Case-Diagram)
+
